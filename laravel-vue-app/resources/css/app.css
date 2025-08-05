@@ -1,0 +1,40 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+
+:root {
+    /* 🎯 Colores Base */
+    --color-fondo: #ffffff;
+    --color-fondo-suave: #f9f9f9;
+    --color-panel: #fdfdfd;
+    --color-panel-oscuro: #f1f1f1;
+
+    --color-texto: #e8e8e8;
+    --color-texto-suave: #666666;
+
+    --color-principal: #0051a0;
+    --color-principal-hover: #003264;
+
+    --color-secundario: #fdd518;
+    --color-secundario-hover: #c98d00;
+
+    /* ✅ Éxito y ⚠️ Error */
+    --color-exito: #7ed6a2;
+    --color-error: #f27878;
+
+    /* 📏 Bordes y Sombras */
+    --color-borde: #dddddd;
+    --color-borde-activo: #c2c2c2;
+    --color-sombra-suave: 0 2px 4px rgba(0, 0, 0, 0.05);
+
+    /* 🔁 Modo Oscuro (opcional, si decides usarlo luego) */
+    --modo-oscuro-fondo: #1f1f1f;
+    --modo-oscuro-texto: #e0e0e0;
+}
